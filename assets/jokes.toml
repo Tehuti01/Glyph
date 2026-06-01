@@ -1,0 +1,147 @@
+[compile_rust]
+lines = [
+    "Negotiating peace with the borrow checker…",
+    "Proving to rustc that we are, in fact, sane…",
+    "Lifetime elision: an act of faith…",
+    "Monomorphizing your generics into the void…",
+    "The trait bounds have spoken…",
+    "Appeasing the orphan rule gods…",
+    "unsafe { trust_me_bro() }…",
+    "Flattening a tower of Result<Option<Result<T>>>…",
+    "Telling the compiler what it already knows…",
+    "Zero-cost abstractions: free as in speech, not as in lunch…",
+]
+
+[install_npm]
+lines = [
+    "Summoning 1,400 dependencies from the void…",
+    "Downloading a modest fraction of the internet…",
+    "node_modules expands toward heat death…",
+    "The left-pad of faith…",
+    "Resolving peer dependencies across 7 parallel universes…",
+    "npm audit: listing the vulnerabilities you'll ignore…",
+    "Building native modules with fingers crossed…",
+    "Hoisting packages into the astral plane…",
+    "lockfile drift detected: the universe shifts…",
+    "One does not simply npm install…",
+]
+
+[run_tests]
+lines = [
+    "Offering sacrifices to the green checkmark…",
+    "Asking the tests to be gentle…",
+    "Schrödinger's suite — passing and failing at once…",
+    "Asserting truth in an uncertain world…",
+    "The test oracle gazes upon your code…",
+    "Flaky test detected: appealing to a higher power…",
+    "Coverage report: how much of the iceberg can you see?…",
+    "Mocking the dependencies, mocking the developer…",
+    "Integration test: where unit tests go to grow up…",
+    "Red, green, refactor: the eternal cycle…",
+]
+
+[git_push]
+lines = [
+    "Transmitting glyphs to the remote temple…",
+    "Ascending the commits to origin/main…",
+    "Force-push? Not on my watch…",
+    "The remote accepts your offering…",
+    "Rebasing reality before the push…",
+    "Compressing objects: the universe grows smaller…",
+    "Writing refs: carving names into stone…",
+    "Pre-push hook: the gatekeeper stirs…",
+    "Delta compression: same code, fewer bytes, more meaning…",
+    "Pushing commits like prayers upstream…",
+]
+
+[big_refactor]
+lines = [
+    "Moving load-bearing walls. Hold still…",
+    "Rewriting the past so the future compiles…",
+    "Untangling the dependency spaghetti…",
+    "Extracting the module from the monolith…",
+    "Renaming across 47 files: the ripple effect…",
+    "Breaking changes: the creative destruction…",
+    "Migrating state: from chaos to order…",
+    "The architecture butterfly effect in motion…",
+    "Shuffling the deck while the game is live…",
+    "Refactor complete. Nothing works. This is progress…",
+]
+
+[thinking]
+lines = [
+    "Consulting the Akashic stack trace…",
+    "Folding the problem through a higher dimension…",
+    "Reading the runes of the type system…",
+    "Traversing the decision tree of infinite branches…",
+    "Decomposing the problem into first principles…",
+    "The neural pathways align with the codebase…",
+    "Contemplating the lambda calculus of existence…",
+    "963 Hz: tuning into the frequency of solutions…",
+    "The sacred geometry of data structures reveals itself…",
+    "Channeling Thoth through the compiler…",
+    "The pineal gland of the codebase activates…",
+    "Meditating on the problem at 963 cycles per second…",
+]
+
+[deploy]
+lines = [
+    "Releasing the artifact into the wild…",
+    "Whispering to the load balancer…",
+    "Rolling deployment: one pod at a time, one prayer at a time…",
+    "Health check: is the service alive, or merely running?…",
+    "Blue-green deployment: choosing between two realities…",
+    "The canary sings in production…",
+    "CDN cache purge: forgetting everything, starting fresh…",
+    "SSL certificate: proving we are who we claim to be…",
+    "Container image: your code in a perfect, reproducible prison…",
+    "Terraform apply: rewriting the infrastructure of reality…",
+]
+
+[search_large]
+lines = [
+    "Reading every glyph in the codex…",
+    "Indexing the infinite library of source…",
+    "grep -r: the brute-force divination…",
+    "Searching 10,000 files for one needle of truth…",
+    "The search tree deepens…",
+    "Pattern matching across the multiverse of modules…",
+    "Ripgrep goes brrr…",
+    "AST traversal: reading code the way code reads itself…",
+]
+
+[db_migrate]
+lines = [
+    "Reshaping reality (rollback on your soul if it fails)…",
+    "ALTER TABLE existence ADD COLUMN meaning…",
+    "Migration 042: the answer to the schema question…",
+    "Foreign keys: the relationships we never asked for…",
+    "Backfilling NULL values with existential dread…",
+    "DROP TABLE IF EXISTS old_paradigm…",
+    "Schema version: time is a flat table…",
+    "Indexing the void for faster queries…",
+]
+
+[download]
+lines = [
+    "Pulling light across the wire…",
+    "Streaming bytes from the cloud temples…",
+    "Content-Length: larger than expected, as always…",
+    "TLS handshake: the secret greeting of machines…",
+    "Downloading at the speed of your ISP's promises…",
+    "304 Not Modified: the universe hasn't changed (or has it?)…",
+    "Following redirects down the rabbit hole…",
+    "gzip: compressing space-time for faster travel…",
+]
+
+[general]
+lines = [
+    "The glyph awakens…",
+    "Thoth types at the speed of thought…",
+    "One moment — aligning the sacred geometries…",
+    "Processing at 963 Hz…",
+    "The familiar is at work…",
+    "Weaving code from the thread of intention…",
+    "The terminal is the temple…",
+    "Compiling reality from source…",
+]

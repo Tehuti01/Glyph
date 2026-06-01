@@ -1,0 +1,54 @@
+# GLYPH Configuration
+# The Sovereign Terminal Coding Familiar
+#
+# Place this file at ~/.glyph/config.toml
+# API keys are read from environment variables.
+
+[providers.anthropic]
+key_env = "ANTHROPIC_API_KEY"
+
+[providers.gemini]
+key_env = "GEMINI_API_KEY"
+
+[providers.openrouter]
+base_url = "https://openrouter.ai/api/v1"
+key_env = "OPENROUTER_API_KEY"
+kind = "openai_compat"
+
+[providers.nebius]
+base_url = "https://api.studio.nebius.com/v1"
+key_env = "NEBIUS_API_KEY"
+kind = "openai_compat"
+
+[defaults]
+model = "anthropic/claude-sonnet-4-20250514"
+fallback = "openrouter/deepseek/deepseek-chat:free"
+
+[permissions]
+auto = [
+    "read_file", "read_lines", "search_code", "search_regex",
+    "git_status", "git_diff", "git_log", "git_branch_list",
+    "lsp_*", "build", "test", "lint", "typecheck",
+    "list_dir", "tree_dir", "stat_file", "head_file", "tail_file",
+    "line_count", "diff_files", "glob_files", "grep_count",
+    "detect_language", "detect_framework", "workspace_scan",
+    "tool_search", "token_count", "cost_estimate",
+    "command_which", "pwd_get",
+    "json_format", "json_validate", "toml_get",
+]
+
+ask = [
+    "write_file", "edit_file", "multi_edit", "create_file", "delete_file",
+    "move_file", "copy_file", "rename_file",
+    "git_add", "git_add_all", "git_commit", "git_push", "git_pull",
+    "git_branch_create", "git_branch_switch", "git_checkout",
+    "package_install", "package_add", "cargo_add", "npm_install", "pip_install",
+    "exec_shell", "shell_run", "search_and_replace",
+    "http_get", "http_post", "download_url",
+]
+
+block = [
+    "git_push_force", "git_reset_hard",
+    "delete_recursive", "remove_dir",
+    "shell_sudo", "secret_write",
+]

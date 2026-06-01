@@ -164,7 +164,7 @@ impl ToolBus {
                     "name": t.name(),
                     "description": t.description(),
                     "parameters": t.parameters(),
-                    "risk_tier": format!("{}", t.risk_tier()),
+                    "risk_tier": format!("{:?}", t.risk_tier()),
                     "read_only": t.is_read_only(),
                 })
             })
